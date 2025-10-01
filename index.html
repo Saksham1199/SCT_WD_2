@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Stopwatch - SkillCraft</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1 class="title">⏱️ STOPWATCH</h1>
+            <p class="subtitle">
+                <span class="status-indicator" id="statusIndicator"></span>
+                Precision Time Tracking
+            </p>
+        </div>
+
+        <div class="stopwatch-display">
+            <div class="time-display" id="timeDisplay">
+                00:00:00<span class="milliseconds">.00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-start" id="startBtn">▶️ Start</button>
+            <button class="btn btn-pause" id="pauseBtn" disabled>⏸️ Pause</button>
+            <button class="btn btn-lap" id="lapBtn" disabled>🏁 Lap</button>
+            <button class="btn btn-reset" id="resetBtn">🔄 Reset</button>
+        </div>
+
+        <div class="lap-section">
+            <h3 class="lap-header">📊 Lap Times</h3>
+            <div class="lap-list" id="lapList">
+                <div class="empty-state">
+                    Start the stopwatch and record your first lap! 🚀
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
